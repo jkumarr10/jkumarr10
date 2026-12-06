@@ -42,12 +42,6 @@ This Veris hackathon prototype helps solar operators decide when a cleaning visi
 
 <sub>The illustration shows two weather scenarios from the local replay prototype.</sub>
 
-## Currently building
-
-I'm working on a prototype to help people spot and track scam calls, including suspected deepfake voice impersonation. It flags warning signs during a call and gives the user a summary to review afterward.
-
-`TypeScript` · `React` · `Gemini`
-
 ## Experience
 
 **AI Engineer (contract), Pinnacle Consulting** · Nov 2024–Feb 2026<br>
